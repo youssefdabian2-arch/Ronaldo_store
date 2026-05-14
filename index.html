@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ronaldo Store</title>
+    <!-- استدعاء أيقونات FontAwesome عشان نملى الفراغات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --mu-red: #DA291C;
+            --mu-black: #000000;
+            --mu-white: #FFFFFF;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--mu-black);
+            color: var(--mu-white);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: radial-gradient(circle at center, #3a0000 0%, #000000 100%);
+        }
+
+        .container {
+            width: 95%;
+            max-width: 600px; /* كبرنا العرض شوية عشان يملى الشاشة */
+            background-color: rgba(20, 20, 20, 0.9);
+            padding: 40px;
+            border-radius: 25px;
+            border: 2px solid var(--mu-red);
+            box-shadow: 0 0 20px rgba(218, 41, 28, 0.4);
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--mu-red);
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+
+        .subtitle {
+            margin-bottom: 40px;
+            color: #aaa;
+            font-weight: 300;
+        }
+
+        /* تعديل الخانات عشان تكون مليانة */
+        .main-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between; /* ده بيخلي الكلام يتوزع يمين وشمال ويملى الخانة */
+            background: var(--mu-red);
+            padding: 20px 25px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: white;
+            margin-bottom: 25px;
+            transition: 0.3s;
+        }
+
+        .main-link:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(218, 41, 28, 0.6);
+        }
+
+        .admin-section {
+            background: #111;
+            border-radius: 15px;
+            padding: 20px;
+            border: 1px solid #333;
+        }
+
+        .admin-row {
+            display: flex;
+            justify-content: space-between; /* توزيع الاسم على اليمين والزرار على الشمال */
+            align-items: center;
+            padding: 15px;
+            border-bottom: 1px solid #222;
+            text-decoration: none;
+            color: white;
+        }
+
+        .admin-row:last-child { border-bottom: none; }
+
+        .admin-row:hover { background: #1a1a1a; }
+
+        .btn-chat {
+            background: #25D366;
+            padding: 8px 15px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            font-weight: bold;
+        }
+
+        .icon-side {
+            font-size: 1.5rem;
+            margin-left: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>RONALDO STORE</h1>
+        <p class="subtitle">THE GOAT STORE</p>
+
+        <!-- خانة الجروب المليانة -->
+        <a href="https://chat.whatsapp.com/LPcJdXVgFjw2EU4Sf0uaoc" class="main-link">
+            <div style="text-align: right;">
+                <span style="font-size: 1.2rem; display: block; font-weight: bold;">جروب العروض والمسابقات</span>
+                <span style="font-size: 0.8rem; color: #ffd7d7;">مسابقات أسبوعية وهدايا كتير 🔥</span>
+            </div>
+            <i class="fab fa-whatsapp icon-side" style="font-size: 2.5rem;"></i>
+        </a>
+
+        <!-- قسم الإدارة -->
+        <div class="admin-section">
+            <div style="color: var(--mu-red); margin-bottom: 15px; font-weight: bold;">تواصل مع الإدارة</div>
+            
+            <a href="https://wa.me/201501586434" class="admin-row">
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-user-shield" style="margin-left: 10px; color: var(--mu-red);"></i>
+                    <span>يوسف (المالك)</span>
+                </div>
+                <span class="btn-chat">تواصل الآن</span>
+            </a>
+
+            <a href="https://wa.me/201151525437" class="admin-row">
+                <div style="display: flex; align-items: center;">
+                    <i class="fas fa-user-cog" style="margin-left: 10px; color: var(--mu-red);"></i>
+                    <span>مودي (أدمن)</span>
+                </div>
+                <span class="btn-chat">تواصل الآن</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
